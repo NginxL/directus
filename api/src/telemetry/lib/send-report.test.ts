@@ -37,6 +37,7 @@ test('Posts stringified report to configured ingress URL', async () => {
 		headers: {
 			'Content-Type': 'application/json',
 		},
+		signal: expect.any(AbortSignal),
 	});
 });
 
@@ -64,6 +65,7 @@ test('Sets optional authorization header based on configured auth var', async ()
 			Authorization: 'test-auth',
 			'Content-Type': 'application/json',
 		},
+		signal: expect.any(AbortSignal),
 	});
 });
 
